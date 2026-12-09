@@ -1,6 +1,6 @@
 # Introduction
 
-Useful Optimizer is a comprehensive Python library containing **118 optimization algorithms** for solving numeric problems. The library is designed to be easy to use while providing research-grade performance and flexibility.
+Useful Optimizer is a comprehensive Python library containing **119 optimization algorithms** for solving numeric problems. The library is designed to be easy to use while providing research-grade performance and flexibility.
 
 ## Why Useful Optimizer?
 

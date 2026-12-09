@@ -384,7 +384,7 @@ export const algorithmsSidebar = [
     ]
   },
   {
-    "text": "\ud83d\udd27 Metaheuristic (14)",
+    "text": "\ud83d\udd27 Metaheuristic (15)",
     "collapsed": true,
     "items": [
       {
@@ -394,6 +394,10 @@ export const algorithmsSidebar = [
       {
         "text": "Arithmetic Optimization Algorithm",
         "link": "/algorithms/metaheuristic/arithmetic-optimization"
+      },
+      {
+        "text": "Brain Storm Optimization",
+        "link": "/algorithms/metaheuristic/brain-storm-optimization"
       },
       {
         "text": "Colliding Bodies Optimization",

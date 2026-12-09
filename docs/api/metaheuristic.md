@@ -1,12 +1,13 @@
 # Metaheuristic API
 
-API reference for the 14 classes of `opt.metaheuristic`. This page is generated from the source; see the [algorithm pages](/algorithms/metaheuristic/) for formulations and references.
+API reference for the 15 classes of `opt.metaheuristic`. This page is generated from the source; see the [algorithm pages](/algorithms/metaheuristic/) for formulations and references.
 
 ## Imports
 
 ```python
 from opt.metaheuristic import (
     ArithmeticOptimizationAlgorithm,
+    BrainStormOptimizer,
     CollidingBodiesOptimization,
     CrossEntropyMethod,
     EagleStrategy,
@@ -32,6 +33,7 @@ Every class takes the objective `func`, the search-space `lower_bound`, `upper_b
 | Class | Algorithm | Additional parameters |
 |-------|-----------|-----------------------|
 | [`ArithmeticOptimizationAlgorithm`](/algorithms/metaheuristic/arithmetic-optimization) | Arithmetic Optimization Algorithm | - |
+| [`BrainStormOptimizer`](/algorithms/metaheuristic/brain-storm-optimization) | Brain Storm Optimization | `n_clusters=5`, `step_size=0.15` |
 | [`CollidingBodiesOptimization`](/algorithms/metaheuristic/colliding-bodies-optimization) | Colliding Bodies Optimization | - |
 | [`CrossEntropyMethod`](/algorithms/metaheuristic/cross-entropy-method) | Cross-Entropy Method | `elite_frac=0.2`, `noise_decay=0.99` |
 | [`EagleStrategy`](/algorithms/metaheuristic/eagle-strategy) | Eagle Strategy | - |

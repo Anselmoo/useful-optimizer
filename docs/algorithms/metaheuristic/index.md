@@ -2,11 +2,12 @@
 
 High-level problem-independent algorithms.
 
-This category contains **14 algorithms**.
+This category contains **15 algorithms**.
 
 | Algorithm | Acronym | Year | Description |
 |-----------|---------|------|-------------|
 | [Arithmetic Optimization Algorithm](./arithmetic-optimization) | AOA | 2021 | Arithmetic Optimization Algorithm (AOA) optimization algorithm. |
+| [Brain Storm Optimization](./brain-storm-optimization) | BSO | 2011 | Brain Storm Optimization (BSO) optimization algorithm. |
 | [Colliding Bodies Optimization](./colliding-bodies-optimization) | CBO | 2014 | Colliding Bodies Optimization (CBO) optimization algorithm. |
 | [Cross-Entropy Method](./cross-entropy-method) | CEM | 1999 | Cross-Entropy Method (CEM) optimization algorithm. |
 | [Eagle Strategy](./eagle-strategy) | ES | 2010 | Eagle Strategy (ES) optimization algorithm. |

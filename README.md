@@ -127,7 +127,7 @@ src/opt/
 ├── evolutionary/        # 6 algorithms
 ├── gradient_based/      # 11 algorithms
 ├── classical/           # 10 algorithms
-├── metaheuristic/       # 14 algorithms
+├── metaheuristic/       # 15 algorithms
 ├── physics_inspired/    # 4 algorithms
 ├── probabilistic/       # 5 algorithms
 ├── social_inspired/     # 4 algorithms
@@ -142,7 +142,7 @@ src/opt/
 
 <!-- BEGIN GENERATED: readme-optimizers (scripts/generate_docs.py) -->
 
-Useful Optimizer includes 118 optimization algorithms in 10 categories, each implemented as a separate module. Every optimizer links to its documentation page, which carries the formulation, parameters, references and benchmark charts, and to its source code.
+Useful Optimizer includes 119 optimization algorithms in 10 categories, each implemented as a separate module. Every optimizer links to its documentation page, which carries the formulation, parameters, references and benchmark charts, and to its source code.
 
 <details>
 <summary><strong>🦋 Swarm Intelligence (56)</strong></summary>
@@ -260,11 +260,12 @@ Traditional mathematical optimization methods.
 </details>
 
 <details>
-<summary><strong>🔧 Metaheuristic (14)</strong></summary>
+<summary><strong>🔧 Metaheuristic (15)</strong></summary>
 
 High-level problem-independent algorithms.
 
 - **[Arithmetic Optimization Algorithm](https://anselmoo.github.io/useful-optimizer/algorithms/metaheuristic/arithmetic-optimization)** ([source](https://github.com/Anselmoo/useful-optimizer/blob/main/src/opt/metaheuristic/arithmetic_optimization.py)) - Arithmetic Optimization Algorithm (AOA) optimization algorithm.
+- **[Brain Storm Optimization](https://anselmoo.github.io/useful-optimizer/algorithms/metaheuristic/brain-storm-optimization)** ([source](https://github.com/Anselmoo/useful-optimizer/blob/main/src/opt/metaheuristic/brain_storm_optimization.py)) - Brain Storm Optimization (BSO) optimization algorithm.
 - **[Colliding Bodies Optimization](https://anselmoo.github.io/useful-optimizer/algorithms/metaheuristic/colliding-bodies-optimization)** ([source](https://github.com/Anselmoo/useful-optimizer/blob/main/src/opt/metaheuristic/colliding_bodies_optimization.py)) - Colliding Bodies Optimization (CBO) optimization algorithm.
 - **[Cross-Entropy Method](https://anselmoo.github.io/useful-optimizer/algorithms/metaheuristic/cross-entropy-method)** ([source](https://github.com/Anselmoo/useful-optimizer/blob/main/src/opt/metaheuristic/cross_entropy_method.py)) - Cross-Entropy Method (CEM) optimization algorithm.
 - **[Eagle Strategy](https://anselmoo.github.io/useful-optimizer/algorithms/metaheuristic/eagle-strategy)** ([source](https://github.com/Anselmoo/useful-optimizer/blob/main/src/opt/metaheuristic/eagle_strategy.py)) - Eagle Strategy (ES) optimization algorithm.
