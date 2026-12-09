@@ -15,10 +15,10 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        python-version: ["3.10", "3.11", "3.12"]
+        python-version: ["3.12", "3.13", "3.14"]
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v4
 
       - name: Install uv
         uses: astral-sh/setup-uv@v7
@@ -32,14 +32,22 @@ jobs:
         run: uv sync --all-groups --all-extras
 
       - name: Run tests
-        run: uv run pytest opt/test/ -v --tb=short
+        run: uv run pytest src/opt/test/ -v --tb=short
+
+      - name: Run doctests
+        run: uv run pytest --doctest-modules --doctest-glob="*.md" -v
+
+      - name: Run tooling and docs consistency tests
+        # Benchmark protocol, metrics and schema; source files == docs pages == JSON == sidebar, and every import shown in
+        # the docs resolves. addopts is cleared: the project default runs doctests.
+        run: uv run pytest scripts/test benchmarks/test -o addopts="" -v --tb=short
 
   lint:
     name: Lint
     runs-on: ubuntu-latest
 
     steps:
-      - uses: actions/checkout@v6
+      - uses: actions/checkout@v4
 
       - name: Install uv
         uses: astral-sh/setup-uv@v7
@@ -53,7 +61,29 @@ jobs:
         run: uv sync
 
       - name: Run ruff check
-        run: uv run ruff check opt/
+        run: uv run ruff check src/opt/ benchmarks/
 
       - name: Run ruff format check
-        run: uv run ruff format --check opt/
+        run: uv run ruff format --check src/opt/ benchmarks/
+
+  type-check:
+    name: Type Check
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install uv
+        uses: astral-sh/setup-uv@v5
+        with:
+          version: "latest"
+
+      - name: Set up Python
+        run: uv python install 3.12
+
+      - name: Install dependencies
+        run: uv sync --group dev
+
+      - name: Run ty
+        run: uv run ty check src/opt/
+        continue-on-error: true
